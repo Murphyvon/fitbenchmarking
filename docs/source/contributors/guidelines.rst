@@ -55,6 +55,23 @@ Code should use the logging in ``utils.log``. This uses Python's built in
 and should be used in place of any print statements to ensure that persistent
 logs are kept after runs.
 
+===========
+Terminology
+===========
+
+**Minimizer** is the preferred term for the algorithm that adjusts the fit
+parameters to minimize the cost function. For example, SciPy is a fitting
+package and ``trf`` is one of its minimizers. Use **solver** when quoting a
+package's own terminology or referring to an API name. See
+:ref:`minimizer_option` for the choices available in each package.
+
+The **Jacobian** is the matrix of first derivatives of the model outputs
+with respect to the fit parameters. Each row corresponds to one output
+and each column to one parameter. For example, for a straight line
+:math:`y = a x + b`, the row at :math:`x` is :math:`(x, 1)` for parameters
+:math:`(a, b)`. See :ref:`structure` for how controllers use Jacobians and
+:ref:`jacobian_option` for how to compute them.
+
 ========
 Spelling
 ========
